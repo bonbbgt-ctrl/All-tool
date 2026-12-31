@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /vi/dashboard
+Disallow: /en/dashboard
+Disallow: /vi/profile
+Disallow: /en/profile
+Disallow: /vi/settings
+Disallow: /en/settings
+
+Sitemap: /sitemap.xml

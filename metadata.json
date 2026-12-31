@@ -1,0 +1,6 @@
+{
+  "name": "ToolNova",
+  "description": "International bilingual (Vietnamese & English) online tools platform foundation with SaaS design system, modular API v1 backend, and PostgreSQL/Supabase-ready schema.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

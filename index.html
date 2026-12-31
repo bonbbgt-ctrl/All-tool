@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>ToolNova – Nền tảng công cụ trực tuyến đa ngôn ngữ</title>
+    <meta
+      name="description"
+      content="ToolNova cung cấp bộ công cụ trực tuyến hiện đại cho hình ảnh, PDF, văn bản, mã QR, tính toán và lập trình. Hỗ trợ tiếng Việt và tiếng Anh."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ToolNova" />
+    <meta property="og:title" content="ToolNova – Nền tảng công cụ trực tuyến đa ngôn ngữ" />
+    <meta
+      property="og:description"
+      content="ToolNova cung cấp bộ công cụ trực tuyến hiện đại cho hình ảnh, PDF, văn bản, mã QR, tính toán và lập trình. Hỗ trợ tiếng Việt và tiếng Anh."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ToolNova – Nền tảng công cụ trực tuyến đa ngôn ngữ" />
+    <meta
+      name="twitter:description"
+      content="ToolNova cung cấp bộ công cụ trực tuyến hiện đại cho hình ảnh, PDF, văn bản, mã QR, tính toán và lập trình."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('toolnova-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+          var path = window.location.pathname || '';
+          if (path.startsWith('/en')) {
+            document.documentElement.setAttribute('lang', 'en');
+            document.documentElement.setAttribute('data-locale', 'en');
+          } else {
+            document.documentElement.setAttribute('lang', 'vi');
+            document.documentElement.setAttribute('data-locale', 'vi');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "ToolNova",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "inLanguage": ["vi", "en"],
+        "description": "International bilingual online tools platform foundation for image, PDF, text, QR, calculator, developer, AI, and productivity workflows.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-white text-slate-900 dark:bg-[#0B1120] dark:text-slate-100 antialiased selection:bg-blue-600/15 selection:text-blue-700 dark:selection:bg-blue-400/20 dark:selection:text-blue-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
